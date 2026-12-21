@@ -9,6 +9,55 @@
   <link rel="stylesheet" href="style.css">
 
   
+
+  <style>
+    /* Project section: reuse the website's cards and buttons. */
+    #projects .project-group + .project-group {
+      margin-top: 2rem;
+    }
+
+    #projects .project-category {
+      font-size: 1.1rem;
+      margin: 0 0 1rem;
+    }
+
+    #projects .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    #projects .project-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    #projects .project-card h4 {
+      font-size: 1.05rem;
+      line-height: 1.4;
+      margin: 0 0 0.65rem;
+    }
+
+    #projects .project-topics {
+      font-size: 0.82rem;
+      line-height: 1.5;
+      margin-top: auto;
+      padding-top: 0.5rem;
+    }
+
+    #projects .project-link {
+      align-self: flex-start;
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+    }
+
+    #projects .projects-more {
+      margin-top: 1.5rem;
+    }
+  </style>
+
 </head>
 
 <body>
@@ -181,17 +230,110 @@
 
 
     <section id="projects">
-      <h2>Research Projects</h2>
+      <h2>Projects</h2>
 
-      <div class="item">
-        <div class="item-date">PhD</div>
-        <div class="item-content">
-          <h3>Special Ordinal Assignment Problem</h3>
-          <p>
-            Study of non-dominated assignments under strict ordinal
-            preferences
-          </p>
+      <div class="project-group" role="group" aria-labelledby="project-category-1">
+        <h3 class="project-category" id="project-category-1">Research Projects</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Efficient Solution Algorithms for Ordinal BUCO</h4>
+            <p>Development of exact algorithms for enumerating non-dominated objective vectors in the ordinal biobjective unconstrained combinatorial optimization problem. The repository includes dynamic programming, tree search, profile enumeration and mathematical programming approaches, as well as 660 benchmark instances.</p>
+            <p class="project-topics">Combinatorial optimization · C · Julia</p>
+            <a class="button project-link" href="https://github.com/baris221/Efficient_Solution_BUCO"
+               target="_blank" rel="noopener noreferrer" aria-label="View Efficient Solution Algorithms for Ordinal BUCO on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
         </div>
+      </div>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-2">
+        <h3 class="project-category" id="project-category-2">Operations Research &amp; Decision Making</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Optimization of the Travelling Thief Problem</h4>
+            <p>Study of the Travelling Thief Problem (TTP) and the Knapsack-Constrained Travelling Salesman Problem (KCTSP). Greedy heuristics, iterative improvement procedures and mathematical programming approaches are implemented and evaluated on benchmark instances.</p>
+            <p class="project-topics">Combinatorial optimization · Heuristics · Python</p>
+            <a class="button project-link" href="https://github.com/kaiserLemon/Projet-maoa"
+               target="_blank" rel="noopener noreferrer" aria-label="View Optimization of the Travelling Thief Problem on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Multicriteria Decision Making under Preference Uncertainty</h4>
+            <p>Study of multicriteria optimization when the decision maker&#x27;s preferences are only partially specified. The project combines dynamic programming for Pareto-optimal solution generation with minimax criteria and interval-based dominance relations.</p>
+            <p class="project-topics">Multiobjective optimization · Decision theory · Python</p>
+            <a class="button project-link" href="https://github.com/baris221/Projet_MADMC_2024_25"
+               target="_blank" rel="noopener noreferrer" aria-label="View Multicriteria Decision Making under Preference Uncertainty on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Learning Vertex Orderings for the Bellman–Ford Algorithm</h4>
+            <p>Investigation of how vertex ordering influences the performance of the Bellman–Ford algorithm. A learning procedure based on previously computed shortest-path trees is used to construct vertex orderings and compare convergence with alternative orderings.</p>
+            <p class="project-topics">Graph algorithms · Learning for optimization · Python</p>
+            <a class="button project-link" href="https://github.com/Romain-MIPI/projet_MOGPL"
+               target="_blank" rel="noopener noreferrer" aria-label="View Learning Vertex Orderings for the Bellman–Ford Algorithm on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Multi-Agent Task Allocation for Taxi Fleets</h4>
+            <p>Design and simulation of task allocation mechanisms for fleets of autonomous taxis. The project compares auction-based task allocation, distributed constraint optimization and routing heuristics for coordinating transportation requests.</p>
+            <p class="project-topics">Multi-agent systems · Distributed optimization · Python</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/Taxi-Task-Allocation"
+               target="_blank" rel="noopener noreferrer" aria-label="View Multi-Agent Task Allocation for Taxi Fleets on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-3">
+        <h3 class="project-category" id="project-category-3">Artificial Intelligence &amp; Machine Learning</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Neural Networks from Scratch</h4>
+            <p>Implementation of a modular neural network framework with NumPy, including linear and nonlinear layers, loss functions, backpropagation and convolutional operations. Experiments on the USPS handwritten digit dataset investigate network architectures and hyperparameters.</p>
+            <p class="project-topics">Deep learning · NumPy · Python</p>
+            <a class="button project-link" href="https://github.com/baris221/ML-2023-24-Baris-Erto"
+               target="_blank" rel="noopener noreferrer" aria-label="View Neural Networks from Scratch on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Deep Reinforcement Learning for Continuous Control</h4>
+            <p>Experimental study of Twin Delayed Deep Deterministic Policy Gradient (TD3) for continuous control. The project evaluates the learning behaviour of the algorithm on the LunarLanderContinuous environment over multiple random seeds.</p>
+            <p class="project-topics">Reinforcement learning · TD3 · Python</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/TD3_study"
+               target="_blank" rel="noopener noreferrer" aria-label="View Deep Reinforcement Learning for Continuous Control on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Artificial Intelligence for Awélé and Othello</h4>
+            <p>Development of an experimental platform for evaluating artificial intelligence agents in two-player strategy games. Minimax, alpha–beta pruning and learning-based approaches are compared through automated matches and computational experiments.</p>
+            <p class="project-topics">Adversarial search · Machine learning · AI</p>
+            <a class="button project-link" href="https://github.com/baris221/Awele-Othello"
+               target="_blank" rel="noopener noreferrer" aria-label="View Artificial Intelligence for Awélé and Othello on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Intelligent Agents for Quoridor</h4>
+            <p>Design and implementation of autonomous agents for a game inspired by Quoridor. Seven strategies are investigated through experiments, combining shortest-path search, adversarial search and Monte Carlo Tree Search with supervised learning.</p>
+            <p class="project-topics">Game AI · Pathfinding · Search</p>
+            <a class="button project-link" href="https://github.com/SU-LU3IN025-fev2023/projet_quoridor-gr1_Djerfaf_Kaftancioglu"
+               target="_blank" rel="noopener noreferrer" aria-label="View Intelligent Agents for Quoridor on GitHub">
+              View on GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <p class="projects-more">
+        <a href="https://github.com/baris221?tab=repositories" target="_blank" rel="noopener noreferrer">View more repositories on GitHub ↗</a>
+      </p>
     </section>
 
 
