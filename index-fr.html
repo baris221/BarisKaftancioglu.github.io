@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site académique personnel de Baris Kaftancioglu, doctorant au LIP6, Sorbonne Université.">
+  <title>Baris Kaftancioglu | Doctorant</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  
+
+  <style>
+    /* Project section: reuse the website's cards and buttons. */
+    #projects .project-group + .project-group {
+      margin-top: 2rem;
+    }
+
+    #projects .project-category {
+      font-size: 1.1rem;
+      margin: 0 0 1rem;
+    }
+
+    #projects .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    #projects .project-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    #projects .project-card h4 {
+      font-size: 1.05rem;
+      line-height: 1.4;
+      margin: 0 0 0.65rem;
+    }
+
+    #projects .project-topics {
+      font-size: 0.82rem;
+      line-height: 1.5;
+      margin-top: auto;
+      padding-top: 0.5rem;
+    }
+
+    #projects .project-link {
+      align-self: flex-start;
+      margin-top: 0.8rem;
+      font-size: 0.85rem;
+    }
+
+    #projects .projects-more {
+      margin-top: 1.5rem;
+    }
+  </style>
+
+</head>
+
+<body>
+<div class="accent-orb" aria-hidden="true"></div>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#">Baris Kaftancioglu</a>
+
+      <div class="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#background">Parcours</a> 
+        <a href="#research">Recherche</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact">Contact</a>
+        <span class="language-switch" aria-label="Language selection">
+          <a class="active" href="index.html" lang="en">EN</a>
+          <a href="index-fr.html" lang="fr" aria-current="page">FR</a>
+          <a href="index-tr.html" lang="tr">TR</a>
+        </span>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="hero">
+      <div class="eyebrow">Doctorant · Informatique</div>
+
+      <h1><span>Baris</span><br><span class="outline">Kaftancioglu</span></h1>
+
+      <p class="subtitle">
+        Doctorant au LIP6, Sorbonne Université. Mes travaux portent sur l’optimisation combinatoire, les problèmes d’affectation ordinale, l’optimisation multiobjectif et la recherche locale.
+      </p>
+
+      <div class="links">
+        <!-- Replace # with your real links -->
+        <a class="button" href="#contact">Courriel</a>
+        <a class="button" href="https://github.com/baris221" target="_blank" rel="noopener">GitHub</a>
+        <a class="button" href="https://scholar.google.com/citations?hl=fr&user=hgexDXEAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="button" href="https://www.linkedin.com/in/baris-kaftancioglu-5bba9a1aa/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="button" href="#">CV ↓</a>
+      </div>
+    </header>
+
+
+    <section id="about">
+      <h2>À propos</h2>
+
+      <div class="intro">
+        <p>
+          Je suis doctorant en informatique au
+          <strong>LIP6, Sorbonne Université</strong>. Mes recherches portent sur l’optimisation combinatoire et les problèmes de décision avec préférences ordinales.
+        </p>
+
+        <p>
+          Je m’intéresse particulièrement aux algorithmes exacts permettant de résoudre ces problèmes.
+        </p>
+      </div>
+    </section>
+
+    <section id="background">
+
+      <h2>Parcours</h2>
+
+      <div class="item">
+        <div class="item-date">2020–2023</div>
+        <div class="item-content">
+          <h3>Licence en informatique — Sorbonne Université</h3>
+          <p>
+            Informatique, avec un accent sur les algorithmes, les structures de données et la recherche opérationnelle.
+          </p>
+        </div>
+        <div class="item-place">Paris, France</div>
+      </div>
+
+      <div class="item">
+        <div class="item-date">2023–2025</div>
+        <div class="item-content">
+          <h3>Master en informatique, AI2D (anciennement ANDROIDE) — Sorbonne Université</h3>
+          <p>
+            Recherche opérationnelle — Intelligence artificielle — Systèmes multi-agents — Robotique.
+          </p>
+        </div>
+        <div class="item-place">Paris, France</div>
+      </div>
+
+    </section>
+
+
+    <section id="research">
+      <h2>Recherche</h2>
+
+      <div class="research-grid">
+
+        <div class="card">
+          <h3>Problème du sac à dos</h3>
+          <p>
+            Le problème du sac à dos ordinal binaire concerne des objets dont les valeurs sont évaluées sur une échelle qualitative plutôt que numérique.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Problème BUCO</h3>
+          <p>
+            Le problème d’optimisation combinatoire biobjectif sans contrainte (BUCO) peut être considéré comme une variante du sac à dos dans laquelle la contrainte de capacité est transformée en fonction objectif.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Affectation ordinale</h3>
+          <p>
+            Problèmes d’affectation dans lesquels les agents expriment leurs préférences sur les tâches par des classements ordinaux plutôt que par des utilités cardinales.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="tags">
+        <span class="tag">Recherche opérationnelle</span>
+        <span class="tag">Optimisation combinatoire</span>
+        <span class="tag">Optimisation ordinale</span>
+        <span class="tag">Problèmes d’affectation</span>
+        <span class="tag">Optimisation multiobjectif</span>
+      </div>
+    </section>
+
+
+    <section id="publications">
+      <h2>Publications & Talks</h2>
+
+      <!-- Add your papers here -->
+
+      <div class="item">
+        <div class="item-date">Février 2026</div>
+        <div class="item-content">
+          <h3>Algorithme d’énumération implicite pour le problème du sac à dos ordinal</h3>
+          <p>
+            ROADEF, Tours, 2026
+          </p>
+          <a href=https://hal.science/hal-05534962>Lien vers l’article</a>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-date">Mai 2026</div>
+        <div class="item-content">
+          <h3>Problème BUCO</h3>
+          <p>
+            MCDM Wuppertal, 2026
+          </p>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-date">Novembre 2026</div>
+        <div class="item-content">
+          <h3>Algorithmes efficaces de résolution pour le problème ordinal biobjectif d’optimisation combinatoire sans contrainte</h3>
+          <p>
+            Algorithmic Decision Theory (ADT'26), Université Paris-Dauphine
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+
+    <section id="projects">
+      <h2>Projets</h2>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-1">
+        <h3 class="project-category" id="project-category-1">Projets de recherche</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Algorithmes efficaces de résolution pour le BUCO ordinal</h4>
+            <p>Développement d’algorithmes exacts pour énumérer les vecteurs objectifs non dominés du problème d’optimisation combinatoire biobjectif ordinal sans contrainte. Le dépôt comprend la programmation dynamique, la recherche arborescente, l’énumération par profils et des approches de programmation mathématique, ainsi que 660 instances de référence.</p>
+            <p class="project-topics">Optimisation combinatoire · C · Julia</p>
+            <a class="button project-link" href="https://github.com/baris221/Efficient_Solution_BUCO"
+               target="_blank" rel="noopener noreferrer" aria-label="View Algorithmes efficaces de résolution pour le BUCO ordinal on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-2">
+        <h3 class="project-category" id="project-category-2">Recherche opérationnelle &amp; Decision Making</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Optimisation du problème du voyageur voleur</h4>
+            <p>Étude du problème du voyageur voleur (TTP) et du problème du voyageur de commerce avec contrainte de sac à dos (KCTSP). Des heuristiques gloutonnes, des procédures d’amélioration itérative et des approches de programmation mathématique sont implémentées et évaluées sur des instances de référence.</p>
+            <p class="project-topics">Projet collaboratif · Optimisation combinatoire · Heuristiques · Python</p>
+            <a class="button project-link" href="https://github.com/kaiserLemon/Projet-maoa"
+               target="_blank" rel="noopener noreferrer" aria-label="View Optimisation du problème du voyageur voleur on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Décision multicritère sous incertitude des préférences</h4>
+            <p>Étude de l’optimisation multicritère lorsque les préférences du décideur ne sont que partiellement spécifiées. Le projet combine la programmation dynamique pour générer des solutions Pareto-optimales avec des critères minimax et des relations de dominance par intervalles.</p>
+            <p class="project-topics">Optimisation multiobjectif · Théorie de la décision · Python</p>
+            <a class="button project-link" href="https://github.com/baris221/Projet_MADMC_2024_25"
+               target="_blank" rel="noopener noreferrer" aria-label="View Décision multicritère sous incertitude des préférences on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Apprentissage d’ordres de sommets pour l’algorithme de Bellman–Ford</h4>
+            <p>Étude de l’influence de l’ordre des sommets sur les performances de l’algorithme de Bellman–Ford. Une procédure d’apprentissage fondée sur les arbres de plus courts chemins déjà calculés construit des ordres de sommets et compare leur convergence à celle d’autres ordres.</p>
+            <p class="project-topics">Projet collaboratif · Algorithmes de graphes · Apprentissage pour l’optimisation · Python</p>
+            <a class="button project-link" href="https://github.com/Romain-MIPI/projet_MOGPL"
+               target="_blank" rel="noopener noreferrer" aria-label="View Apprentissage d’ordres de sommets pour l’algorithme de Bellman–Ford on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Affectation multi-agent pour une flotte de taxis</h4>
+            <p>Conception et simulation de mécanismes d’affectation de tâches pour des flottes de taxis autonomes. Le projet compare les enchères, l’optimisation distribuée sous contraintes et les heuristiques de routage pour coordonner les demandes de transport.</p>
+            <p class="project-topics">Projet collaboratif · Systèmes multi-agents · Optimisation distribuée · Python</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/Taxi-Task-Allocation"
+               target="_blank" rel="noopener noreferrer" aria-label="View Affectation multi-agent pour une flotte de taxis on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-3">
+        <h3 class="project-category" id="project-category-3">Intelligence artificielle et apprentissage automatique</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Réseaux de neurones depuis zéro</h4>
+            <p>Implémentation d’un cadre modulaire de réseaux de neurones avec NumPy, comprenant des couches linéaires et non linéaires, des fonctions de perte, la rétropropagation et les opérations convolutionnelles. Des expériences sur USPS étudient les architectures de réseaux et les hyperparamètres.</p>
+            <p class="project-topics">Apprentissage profond · NumPy · Python</p>
+            <a class="button project-link" href="https://github.com/baris221/ML-2023-24-Baris-Erto"
+               target="_blank" rel="noopener noreferrer" aria-label="View Réseaux de neurones depuis zéro on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Apprentissage par renforcement profond pour le contrôle continu</h4>
+            <p>Étude expérimentale de Twin Delayed Deep Deterministic Policy Gradient (TD3) pour le contrôle continu. Le projet évalue le comportement d’apprentissage de l’algorithme sur LunarLanderContinuous avec plusieurs graines aléatoires.</p>
+            <p class="project-topics">Projet collaboratif · Apprentissage par renforcement · TD3 · Python</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/TD3_study"
+               target="_blank" rel="noopener noreferrer" aria-label="View Apprentissage par renforcement profond pour le contrôle continu on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Intelligence artificielle pour Awélé et Othello</h4>
+            <p>Développement d’une plateforme expérimentale pour évaluer des agents d’intelligence artificielle dans des jeux de stratégie à deux joueurs. Les approches minimax, élagage alpha–bêta et apprentissage sont comparées lors de parties automatisées et d’expériences computationnelles.</p>
+            <p class="project-topics">Recherche adversarial · Apprentissage automatique · IA</p>
+            <a class="button project-link" href="https://github.com/baris221/Awele-Othello"
+               target="_blank" rel="noopener noreferrer" aria-label="View Intelligence artificielle pour Awélé et Othello on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Agents intelligents pour Quoridor</h4>
+            <p>Conception et implémentation d’agents autonomes pour un jeu inspiré de Quoridor. Sept stratégies sont étudiées expérimentalement, combinant plus courts chemins, recherche adversariale et Monte Carlo Tree Search avec apprentissage supervisé.</p>
+            <p class="project-topics">Projet collaboratif · IA de jeu · Recherche de chemin · Recherche</p>
+            <a class="button project-link" href="https://github.com/SU-LU3IN025-fev2023/projet_quoridor-gr1_Djerfaf_Kaftancioglu"
+               target="_blank" rel="noopener noreferrer" aria-label="View Agents intelligents pour Quoridor on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+          <article class="card project-card">
+            <h4>Apprentissage par renforcement profond multi-agent</h4>
+            <p>Étude expérimentale du deep Q-learning (DQN) dans un environnement coopératif multi-agent. Le projet étudie l’apprentissage et la conception des récompenses dans l’environnement Knights–Archers–Zombies de PettingZoo, avec des notebooks d’entraînement et des démonstrations du comportement des agents.</p>
+            <p class="project-topics">Projet collaboratif · Apprentissage par renforcement multi-agent · DQN · Python</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/MultiAgentDeepRL"
+               target="_blank" rel="noopener noreferrer" aria-label="View Apprentissage par renforcement profond multi-agent on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <div class="project-group" role="group" aria-labelledby="project-category-4">
+        <h3 class="project-category" id="project-category-4">Robotique</h3>
+        <div class="research-grid project-grid">
+          <article class="card project-card">
+            <h4>Calibration automatique des moteurs pour robots Pogobot</h4>
+            <p>Développement et étude expérimentale de la calibration automatique des moteurs pour la plateforme robotique Pogobot. Le projet comprend des routines de calibration, des démonstrations de mouvements et des données expérimentales pour étudier le comportement des moteurs et améliorer le contrôle du mouvement.</p>
+            <p class="project-topics">Collaborative project · Robotique · Motor calibration · Embedded systems</p>
+            <a class="button project-link" href="https://github.com/PaulTiberiu/motor_calibration_pogobot"
+               target="_blank" rel="noopener noreferrer" aria-label="View Calibration automatique des moteurs pour robots Pogobot on GitHub">
+              Voir sur GitHub ↗
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <p class="projects-more">
+        <a href="https://github.com/baris221?tab=repositories" target="_blank" rel="noopener noreferrer">Voir plus de dépôts sur GitHub ↗</a>
+      </p>
+    </section>
+
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <div class="intro">
+        <p>
+          <strong>LIP6 — Sorbonne University</strong><br>
+          Paris, France
+        </p>
+
+        <p>
+          Courriel :
+          <a href="mailto:Baris.Kaftancioglu@lip6.fr">
+            Baris.Kaftancioglu@lip6.fr
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Baris Kaftancioglu · Réalisé pour GitHub Pages
+  </footer>
+
+</body>
+</html>
